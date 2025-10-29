@@ -10,6 +10,8 @@ import Footer from './components/Footer';
 import FoodDeliveryHeader from './pages/navbar';
 import HowItWorks from './components/HowtoWorks';
 
+
+
 function App() {
   return (
     <div className="App">
